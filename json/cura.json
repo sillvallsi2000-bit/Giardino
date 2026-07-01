@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Giardino.bio",
+  "url": "https://giardino.bio/cura.php",
+  "description": "Scopri come prenderti cura delle piante in Italia: irrigazione corretta, potatura, concimazione e protezione da parassiti e malattie. Consigli pratici per casa e giardino.",
+  "inLanguage": "it-IT",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Redazione Giardino.bio",
+    "url": "https://giardino.bio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+    }
+  },
+  "mainEntity": [
+    {
+      "@type": "Article",
+      "headline": "Consigli utili per la cura quotidiana delle piante",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Consigli_utili.php",
+      "url": "https://giardino.bio/Consigli_utili.php",
+      "image": "https://giardino.bio/img/cura/Consigli_utili.jpg",
+      "description": "Consigli pratici per mantenere piante sane: irrigazione corretta, luce adeguata, scelta del terreno e accorgimenti quotidiani per prevenire stress e ingiallimenti.",
+      "datePublished": "2026-02-07T10:00:00+01:00",
+      "dateModified": "2026-02-07T10:00:00+01:00",
+      "articleSection": "Cura delle piante",
+      "about": [
+        "Cura quotidiana delle piante",
+        "Irrigazione corretta",
+        "Luce e terreno",
+        "Prevenzione stress delle piante"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Potatura delle piante: quando e come farla correttamente",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Potatura_delle_piante.php",
+      "url": "https://giardino.bio/Potatura_delle_piante.php",
+      "image": "https://giardino.bio/img/cura/Potatura_delle_piante.jpg",
+      "description": "Guida alla potatura delle piante: periodi migliori, rami da eliminare e tecniche corrette per stimolare crescita e fioriture, evitando errori comuni.",
+      "datePublished": "2026-02-07T10:30:00+01:00",
+      "dateModified": "2026-02-07T10:30:00+01:00",
+      "articleSection": "Cura delle piante",
+      "about": [
+        "Potatura delle piante",
+        "Tecniche di potatura",
+        "Fioritura e crescita",
+        "Strumenti da potatura"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Come curare e prevenire le malattie delle piante",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Come_curare.php",
+      "url": "https://giardino.bio/Come_curare.php",
+      "image": "https://giardino.bio/img/cura/cura.webp",
+      "description": "Come riconoscere sintomi e cause di malattie e parassiti: azioni rapide, prevenzione e metodi efficaci per proteggere le piante e favorire una ripresa sana.",
+      "datePublished": "2026-02-07T11:00:00+01:00",
+      "dateModified": "2026-02-07T11:00:00+01:00",
+      "articleSection": "Cura delle piante",
+      "about": [
+        "Malattie delle piante",
+        "Parassiti delle piante",
+        "Prevenzione",
+        "Cura e protezione"
+      ]
+    }
+  ]
+}

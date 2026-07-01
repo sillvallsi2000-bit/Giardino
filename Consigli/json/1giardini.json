@@ -1,0 +1,21 @@
+{
+  "headline": "Giardini italiani",
+  "description": "Esplora i giardini storici, contemporanei e urbani d’Italia, con approfondimenti su design, botanica e tradizioni paesaggistiche.",
+  "image": "img/giardini.webp",
+   "author": {
+    "@type": "Organization",
+    "name": "Redazione Giardino.bio",
+    "url": "https://giardino.bio/"
+  },
+  "about": [
+    "Giardini storici e ville",
+    "Giardini moderni e urbani",
+    "Tecniche di progettazione paesaggistica"
+  ],
+  "faq": [
+    {
+      "question": "Quali tecniche rendono un giardino sostenibile?",
+      "answer": "Uso di piante autoctone, irrigazione naturale, compostaggio, pacciamatura (mulching) e progettazione ecologica degli spazi verdi."
+    }
+  ]
+}

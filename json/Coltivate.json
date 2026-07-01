@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Giardino.bio",
+  "url": "https://giardino.bio/piante.php",
+  "description": "Guida completa alle piante mediterranee, autoctone, coltivate e ornamentali per giardini e paesaggi italiani.",
+  "inLanguage": "it",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Redazione Giardino.bio",
+    "url": "https://giardino.bio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+    }
+  },
+  "mainEntity": [
+    {
+      "@type": "Article",
+      "headline": "Piante Mediterranee e Costiere",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Mediterranee.php",
+      "url": "https://giardino.bio/Mediterranee.php",
+      "image": "https://giardino.bio/img/Mediterranee.jpg",
+      "description": "Panoramica sulle piante mediterranee e costiere, resistenti alla siccità e ideali per climi caldi e ventosi.",
+      "datePublished": "2026-01-11T10:00:00+01:00",
+      "dateModified": "2026-01-11T12:00:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Piante Mediterranee",
+        "Piante Costiere",
+        "Flora resistente alla siccità"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Alberi e Arbusti Autoctoni",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Alberi.php",
+      "url": "https://giardino.bio/Alberi.php",
+      "image": "https://giardino.bio/img/Alberi.jpg",
+      "description": "Specie arboree e arbustive autoctone fondamentali per biodiversità ed ecosistemi locali.",
+      "datePublished": "2026-01-11T10:30:00+01:00",
+      "dateModified": "2026-01-11T12:30:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Alberi autoctoni",
+        "Arbusti autoctoni",
+        "Biodiversità locale"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Piante Coltivate Principali in Italia: guida e lista completa",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Coltivate.php",
+      "url": "https://giardino.bio/Coltivate.php",
+      "image": "https://giardino.bio/img/Coltivate.jpg",
+      "description": "Le principali piante coltivate dell’agricoltura mediterranea e italiana: cereali, legumi, ortaggi, fruttiferi, colture industriali e aromatiche.",
+      "datePublished": "2026-01-11T11:00:00+01:00",
+      "dateModified": "2026-02-01T10:00:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Agricoltura mediterranea",
+        "Piante alimentari",
+        "Coltivazioni tradizionali",
+        "Cereali",
+        "Ortaggi",
+        "Fruttiferi"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Piante Ornamentali Comuni",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Ornamentali.php",
+      "url": "https://giardino.bio/Ornamentali.php",
+      "image": "https://giardino.bio/img/Ornamentali.jpg",
+      "description": "Piante ornamentali utilizzate in giardini, parchi e spazi urbani italiani.",
+      "datePublished": "2026-01-11T11:30:00+01:00",
+      "dateModified": "2026-01-11T13:30:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Piante ornamentali",
+        "Giardini decorativi",
+        "Paesaggio urbano"
+      ]
+
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://giardino.bio/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Piante",
+      "item": "https://giardino.bio/piante.php"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Piante Coltivate Principali",
+      "item": "https://giardino.bio/Coltivate.php"
+    }
+  ]
+}
+

@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Giardino.bio",
+  "url": "https://giardino.bio/Ornamentali.php",
+  "description": "Scopri le piante ornamentali più comuni in Italia: alberi, arbusti, rampicanti e fioriture stagionali. Consigli pratici su scelta, cura e abbinamenti.",
+  "inLanguage": "it",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Redazione Giardino.bio",
+    "url": "https://giardino.bio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+    }
+  },
+  "mainEntity": [
+    {
+      "@type": "Article",
+      "headline": "Piante Ornamentali Comuni in Italia: Guida, Idee e Cura",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Ornamentali.php",
+      "url": "https://giardino.bio/Ornamentali.php",
+      "image": "https://giardino.bio/img/facebook/Ornamentali_fb.jpg",
+      "description": "Guida alle piante ornamentali più comuni in Italia: alberi, arbusti, rampicanti e fioriture stagionali, con consigli su scelta, cura e abbinamenti.",
+      "datePublished": "2026-02-07T10:00:00+01:00",
+      "dateModified": "2026-02-07T10:30:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Piante ornamentali comuni",
+        "Alberi ornamentali",
+        "Arbusti ornamentali",
+        "Rampicanti",
+        "Piante sempreverdi",
+        "Piante da terrazzo",
+        "Cura delle piante ornamentali"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Alberi ornamentali",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Ornamentali.php#alberi-ornamentali",
+      "url": "https://giardino.bio/Ornamentali.php#alberi-ornamentali",
+      "image": "https://giardino.bio/img/Ornamentali-mobile.jpg",
+      "description": "Selezione e consigli sugli alberi ornamentali più usati nei giardini italiani: ombra, struttura e valore paesaggistico.",
+      "datePublished": "2026-02-07T10:05:00+01:00",
+      "dateModified": "2026-02-07T10:35:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Alberi ornamentali",
+        "Ombra in giardino",
+        "Struttura del verde"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Arbusti e siepi ornamentali",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Ornamentali.php#arbusti-siepi",
+      "url": "https://giardino.bio/Ornamentali.php#arbusti-siepi",
+      "image": "https://giardino.bio/img/Ornamentali-mobile.jpg",
+      "description": "Arbusti ornamentali e piante da siepe: privacy, bordure, fioriture e manutenzione in climi italiani.",
+      "datePublished": "2026-02-07T10:10:00+01:00",
+      "dateModified": "2026-02-07T10:40:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Arbusti ornamentali",
+        "Siepi",
+        "Bordure",
+        "Giardini decorativi"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Rampicanti ornamentali",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Ornamentali.php#rampicanti",
+      "url": "https://giardino.bio/Ornamentali.php#rampicanti",
+      "image": "https://giardino.bio/img/Ornamentali-mobile.jpg",
+      "description": "Rampicanti per pergole, muri e recinzioni: fioriture, profumi e schermature verdi per balconi e giardini.",
+      "datePublished": "2026-02-07T10:15:00+01:00",
+      "dateModified": "2026-02-07T10:45:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Rampicanti",
+        "Pergole",
+        "Recinzioni verdi",
+        "Giardinaggio"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Cura e manutenzione delle piante ornamentali",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/Ornamentali.php#cura",
+      "url": "https://giardino.bio/Ornamentali.php#cura",
+      "image": "https://giardino.bio/img/Ornamentali-mobile.jpg",
+      "description": "Consigli pratici: irrigazione, drenaggio, concimazione, potatura e prevenzione dei parassiti per piante ornamentali sane.",
+      "datePublished": "2026-02-07T10:20:00+01:00",
+      "dateModified": "2026-02-07T10:50:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Cura delle piante ornamentali",
+        "Irrigazione",
+        "Potatura",
+        "Concimazione"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Giardino.bio",
+  "url": "https://www.giardino.bio/index.php",
+  "description": "Giardini italiani è una guida completa al mondo del verde: piante da interno ed esterno, giardini storici e moderni, cura del verde e letture consigliate per appassionati di botanica e paesaggio.",
+  "inLanguage": "it",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Redazione Giardino.bio",
+    "url": "https://www.giardino.bio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+    }
+  },
+  "mainEntity": [
+    {
+      "@type": "Article",
+      "headline": "Piante",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://www.giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://www.giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://www.giardino.bio/piante.php",
+      "url": "https://www.giardino.bio/piante.php",
+      "image": "https://www.giardino.bio/img/piante.webp",
+      "description": "Scopri descrizioni, immagini e consigli per prenderti cura delle tue piante in modo efficace.",
+      "datePublished": "2026-01-11T10:00:00+01:00",
+      "dateModified": "2026-01-11T12:00:00+01:00",
+      "articleSection": "Piante",
+      "about": [
+        "Piante Mediterranee e Costiere",
+        "Alberi e Arbusti Autoctoni",
+        "Piante Coltivate Principali",
+        "Piante Ornamentali Comuni"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Giardini italiani",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://www.giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://www.giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://www.giardino.bio/giardini.php",
+      "url": "https://www.giardino.bio/giardini.php",
+      "image": "https://www.giardino.bio/img/giardini.webp",
+      "description": "Esplora i giardini storici, contemporanei e urbani d’Italia, con approfondimenti su design, botanica e tradizioni paesaggistiche.",
+      "datePublished": "2026-01-11T10:30:00+01:00",
+      "dateModified": "2026-01-11T12:30:00+01:00",
+      "articleSection": "Giardini italiani",
+      "about": [
+        "Giardini storici e ville",
+        "Giardini moderni e urbani",
+        "Tecniche di progettazione paesaggistica"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Cura delle piante",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://www.giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://www.giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://www.giardino.bio/cura.php",
+      "url": "https://www.giardino.bio/cura.php",
+      "image": "https://www.giardino.bio/img/cura.webp",
+      "description": "Scopri guide pratiche per mantenere piante sane e rigogliose, sia in casa sia in giardino.",
+      "datePublished": "2026-01-11T11:00:00+01:00",
+      "dateModified": "2026-01-11T13:00:00+01:00",
+      "articleSection": "Cura delle piante",
+      "about": [
+        "Irrigazione corretta",
+        "Potatura e concimazione",
+        "Protezione da parassiti e malattie"
+      ]
+    }
+  ]
+}

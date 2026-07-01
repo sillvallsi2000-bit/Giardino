@@ -1,0 +1,108 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://giardino.bio/#website",
+      "url": "https://giardino.bio/",
+      "name": "Giardino.bio",
+      "description": "Guida completa alle piante mediterranee, autoctone e ornamentali.",
+      "inLanguage": "it-IT",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://giardino.bio/#organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png",
+          "width": 32,
+          "height": 32
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://giardino.bio/cura/Potatura_olivo.php/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://giardino.bio/index.php"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cura",
+          "item": "https://giardino.bio/cura.php"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Potatura",
+          "item": "https://giardino.bio/Potatura_delle_piante.php"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Potatura dell’Olivo"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://giardino.bio/cura/Potatura_olivo.php/#article",
+      "isPartOf": {
+        "@id": "https://giardino.bio/cura/Potatura_olivo.php/#webpage"
+      },
+      "author": {
+        "@id": "https://giardino.bio/#organization"
+      },
+      "headline": "Potatura dell’Olivo: Guida Completa, Tecniche e Periodo Ideale",
+      "description": "Scopri come e quando potare l'olivo per massimizzare la produzione di olio. Guida pratica su tecniche di taglio, strumenti e vaso policonico.",
+      "image": "https://giardino.bio/img/cura/Potatura_Olivo_001.jpg",
+      "datePublished": "2026-01-11T10:00:00+01:00",
+      "dateModified": "2026-03-14T12:00:00+01:00",
+      "mainEntityOfPage": "https://giardino.bio/cura/Potatura_olivo.php",
+      "publisher": {
+        "@id": "https://giardino.bio/#organization"
+      },
+      "articleSection": "Cura delle piante",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Potatura dell'olivo"
+        },
+        {
+          "@type": "Thing",
+          "name": "Vaso policonico"
+        },
+        {
+          "@type": "Thing",
+          "name": "Agricoltura mediterranea"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://giardino.bio/cura/Potatura_olivo.php/#webpage",
+      "url": "https://giardino.bio/cura/Potatura_olivo.php",
+      "name": "Potatura dell’Olivo: Guida Completa - Giardino.bio",
+      "description": "Scopri come e quando potare l'olivo per massimizzare la produzione di olio.",
+      "breadcrumb": {
+        "@id": "https://giardino.bio/cura/Potatura_olivo.php/#breadcrumb"
+      },
+      "inLanguage": "it-IT",
+      "potentialAction": [
+        {
+          "@type": "ReadAction",
+          "target": [
+            "https://giardino.bio/cura/Potatura_olivo.php"
+          ]
+        }
+      ]
+    }
+  ]
+}

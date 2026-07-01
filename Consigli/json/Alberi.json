@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Giardino.bio",
+  "url": "https://giardino.bio/Alberi.php",
+  "description": "Specie autoctone italiane: alberi e arbusti nativi utili per biodiversità, siepi, giardini e rinaturalizzazione.",
+  "inLanguage": "it",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Redazione Giardino.bio",
+    "url": "https://giardino.bio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+    }
+  },
+  "mainEntity": [
+    {
+      "@type": "Article",
+      "headline": "Alberi e Arbusti Autoctoni d’Italia | Specie Native per Giardini",
+      "description": "Scopri alberi e arbusti autoctoni italiani: specie resistenti e utili per biodiversità, siepi, giardini e rinaturalizzazione. Consigli e lista completa.",
+      "inLanguage": "it",
+      "articleSection": "Piante",
+      "keywords": [
+        "alberi autoctoni italiani",
+        "arbusti autoctoni italia",
+        "piante native italia",
+        "specie autoctone",
+        "siepe mediterranea",
+        "biodiversità giardino",
+        "piante per rinaturalizzazione",
+        "arbusti mediterranei",
+        "alberi mediterranei"
+      ],
+      "about": [
+        "Alberi autoctoni",
+        "Arbusti autoctoni",
+        "Biodiversità locale",
+        "Rinaturalizzazione",
+        "Siepi ecologiche"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://giardino.bio/Alberi.php"
+      },
+      "url": "https://giardino.bio/Alberi.php",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://giardino.bio/img/Piante/Mediterranee/facebook/piante_fb.jpg",
+        "width": 968,
+        "height": 504
+      },
+      "datePublished": "2026-01-27T10:00:00+01:00",
+      "dateModified": "2026-01-27T10:00:00+01:00",
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "Catalogo alberi e arbusti autoctoni d'Italia",
+        "itemListOrder": "https://schema.org/ItemListUnordered",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Quercus ilex (Leccio)", "url": "https://giardino.bio/piante/Quercus_ilex.php" },
+          { "@type": "ListItem", "position": 2, "name": "Quercus suber (Sughera)", "url": "https://giardino.bio/piante/Quercus_suber.php" },
+          { "@type": "ListItem", "position": 3, "name": "Quercus robur (Farnia)", "url": "https://giardino.bio/piante/Quercus_robur.php" },
+          { "@type": "ListItem", "position": 4, "name": "Quercus pubescens (Roverella)", "url": "https://giardino.bio/piante/Quercus_pubescens.php" },
+          { "@type": "ListItem", "position": 5, "name": "Quercus cerris (Cerro)", "url": "https://giardino.bio/piante/Quercus_cerris.php" },
+          { "@type": "ListItem", "position": 6, "name": "Fagus sylvatica (Faggio)", "url": "https://giardino.bio/piante/Fagus_sylvatica.php" },
+          { "@type": "ListItem", "position": 7, "name": "Castanea sativa (Castagno)", "url": "https://giardino.bio/piante/Castanea_sativa.php" },
+          { "@type": "ListItem", "position": 8, "name": "Ostrya carpinifolia (Carpino nero)", "url": "https://giardino.bio/piante/Ostrya_carpinifolia.php" },
+          { "@type": "ListItem", "position": 9, "name": "Carpinus betulus (Carpino bianco)", "url": "https://giardino.bio/piante/Carpinus_betulus.php" },
+          { "@type": "ListItem", "position": 10, "name": "Acer campestre (Acero campestre)", "url": "https://giardino.bio/piante/Acer_campestre.php" },
+          { "@type": "ListItem", "position": 11, "name": "Acer monspessulanum (Acero minore)", "url": "https://giardino.bio/piante/Acer_monspessulanum.php" },
+          { "@type": "ListItem", "position": 12, "name": "Fraxinus ornus (Orniello)", "url": "https://giardino.bio/piante/Fraxinus_ornus.php" },
+          { "@type": "ListItem", "position": 13, "name": "Fraxinus excelsior (Frassino maggiore)", "url": "https://giardino.bio/piante/Fraxinus_excelsior.php" },
+          { "@type": "ListItem", "position": 14, "name": "Ulmus minor (Olmo campestre)", "url": "https://giardino.bio/piante/Ulmus_minor.php" },
+          { "@type": "ListItem", "position": 15, "name": "Populus alba (Pioppo bianco)", "url": "https://giardino.bio/piante/Populus_alba.php" },
+          { "@type": "ListItem", "position": 16, "name": "Populus nigra (Pioppo nero)", "url": "https://giardino.bio/piante/Populus_nigra.php" },
+          { "@type": "ListItem", "position": 17, "name": "Salix alba (Salice bianco)", "url": "https://giardino.bio/piante/Salix_alba.php" },
+          { "@type": "ListItem", "position": 18, "name": "Salix caprea (Salicone)", "url": "https://giardino.bio/piante/Salix_caprea.php" },
+          { "@type": "ListItem", "position": 19, "name": "Alnus glutinosa (Ontano nero)", "url": "https://giardino.bio/piante/Alnus_glutinosa.php" },
+          { "@type": "ListItem", "position": 20, "name": "Betula pendula (Betulla)", "url": "https://giardino.bio/piante/Betula_pendula.php" },
+          { "@type": "ListItem", "position": 21, "name": "Tilia cordata (Tiglio selvatico)", "url": "https://giardino.bio/piante/Tilia_cordata.php" },
+          { "@type": "ListItem", "position": 22, "name": "Tilia platyphyllos (Tiglio nostrano)", "url": "https://giardino.bio/piante/Tilia_platyphyllos.php" },
+          { "@type": "ListItem", "position": 23, "name": "Sorbus aucuparia (Sorbo degli uccellatori)", "url": "https://giardino.bio/piante/Sorbus_aucuparia.php" },
+          { "@type": "ListItem", "position": 24, "name": "Sorbus domestica (Sorbo domestico)", "url": "https://giardino.bio/piante/Sorbus_domestica.php" },
+          { "@type": "ListItem", "position": 25, "name": "Celtis australis (Bagolaro)", "url": "https://giardino.bio/piante/Celtis_australis.php" },
+          { "@type": "ListItem", "position": 26, "name": "Pinus pinea (Pino domestico)", "url": "https://giardino.bio/piante/Pinus_pinea.php" },
+          { "@type": "ListItem", "position": 27, "name": "Pinus halepensis (Pino d’Aleppo)", "url": "https://giardino.bio/piante/Pinus_halepensis.php" },
+          { "@type": "ListItem", "position": 28, "name": "Pinus pinaster (Pino marittimo)", "url": "https://giardino.bio/piante/Pinus_pinaster.php" },
+          { "@type": "ListItem", "position": 29, "name": "Pinus nigra (Pino nero)", "url": "https://giardino.bio/piante/Pinus_nigra.php" },
+          { "@type": "ListItem", "position": 30, "name": "Pinus sylvestris (Pino silvestre)", "url": "https://giardino.bio/piante/Pinus_sylvestris.php" },
+          { "@type": "ListItem", "position": 31, "name": "Abies alba (Abete bianco)", "url": "https://giardino.bio/piante/Abies_alba.php" },
+          { "@type": "ListItem", "position": 32, "name": "Picea abies (Abete rosso)", "url": "https://giardino.bio/piante/Picea_abies.php" },
+
+          { "@type": "ListItem", "position": 33, "name": "Arbutus unedo (Corbezzolo)", "url": "https://giardino.bio/piante/Arbutus_unedo.php" },
+          { "@type": "ListItem", "position": 34, "name": "Myrtus communis (Mirto)", "url": "https://giardino.bio/piante/Myrtus_communis.php" },
+          { "@type": "ListItem", "position": 35, "name": "Pistacia lentiscus (Lentisco)", "url": "https://giardino.bio/piante/Pistacia_lentiscus.php" },
+          { "@type": "ListItem", "position": 36, "name": "Phillyrea latifolia (Fillirea)", "url": "https://giardino.bio/piante/Phillyrea_latifolia.php" },
+          { "@type": "ListItem", "position": 37, "name": "Phillyrea angustifolia (Fillirea a foglie strette)", "url": "https://giardino.bio/piante/Phillyrea_angustifolia.php" },
+          { "@type": "ListItem", "position": 38, "name": "Erica arborea (Erica arborea)", "url": "https://giardino.bio/piante/Erica_arborea.php" },
+          { "@type": "ListItem", "position": 39, "name": "Erica multiflora (Erica multiflora)", "url": "https://giardino.bio/piante/Erica_multiflora.php" },
+          { "@type": "ListItem", "position": 40, "name": "Cistus monspeliensis (Cisto di Montpellier)", "url": "https://giardino.bio/piante/Cistus_monspeliensis.php" },
+          { "@type": "ListItem", "position": 41, "name": "Cistus salvifolius (Cisto femmina)", "url": "https://giardino.bio/piante/Cistus_salvifolius.php" },
+          { "@type": "ListItem", "position": 42, "name": "Cistus creticus (Cisto rosa)", "url": "https://giardino.bio/piante/Cistus_creticus.php" },
+          { "@type": "ListItem", "position": 43, "name": "Salvia rosmarinus (Rosmarino)", "url": "https://giardino.bio/piante/Salvia_rosmarinus.php" },
+          { "@type": "ListItem", "position": 44, "name": "Lavandula stoechas (Lavanda selvatica)", "url": "https://giardino.bio/piante/Lavandula_stoechas.php" },
+          { "@type": "ListItem", "position": 45, "name": "Helichrysum italicum (Elicriso)", "url": "https://giardino.bio/piante/Helichrysum_italicum.php" },
+          { "@type": "ListItem", "position": 46, "name": "Spartium junceum (Ginestra odorosa)", "url": "https://giardino.bio/piante/Spartium_junceum.php" },
+          { "@type": "ListItem", "position": 47, "name": "Cytisus scoparius (Ginestra dei carbonai)", "url": "https://giardino.bio/piante/Cytisus_scoparius.php" },
+          { "@type": "ListItem", "position": 48, "name": "Juniperus communis (Ginepro comune)", "url": "https://giardino.bio/piante/Juniperus_communis.php" },
+          { "@type": "ListItem", "position": 49, "name": "Juniperus oxycedrus (Ginepro rosso)", "url": "https://giardino.bio/piante/Juniperus_oxycedrus.php" },
+          { "@type": "ListItem", "position": 50, "name": "Rhamnus alaternus (Alaterno)", "url": "https://giardino.bio/piante/Rhamnus_alaternus.php" },
+          { "@type": "ListItem", "position": 51, "name": "Rhamnus cathartica (Spincervino)", "url": "https://giardino.bio/piante/Rhamnus_cathartica.php" },
+          { "@type": "ListItem", "position": 52, "name": "Crataegus monogyna (Biancospino)", "url": "https://giardino.bio/piante/Crataegus_monogyna.php" },
+          { "@type": "ListItem", "position": 53, "name": "Prunus spinosa (Prugnolo)", "url": "https://giardino.bio/piante/Prunus_spinosa.php" },
+          { "@type": "ListItem", "position": 54, "name": "Cornus sanguinea (Sanguinello)", "url": "https://giardino.bio/piante/Cornus_sanguinea.php" },
+          { "@type": "ListItem", "position": 55, "name": "Cornus mas (Corniolo)", "url": "https://giardino.bio/piante/Cornus_mas.php" },
+          { "@type": "ListItem", "position": 56, "name": "Viburnum lantana (Viburno lantana)", "url": "https://giardino.bio/piante/Viburnum_lantana.php" },
+          { "@type": "ListItem", "position": 57, "name": "Viburnum opulus (Viburno opolo)", "url": "https://giardino.bio/piante/Viburnum_opulus.php" },
+          { "@type": "ListItem", "position": 58, "name": "Ligustrum vulgare (Ligustro comune)", "url": "https://giardino.bio/piante/Ligustrum_vulgare.php" },
+          { "@type": "ListItem", "position": 59, "name": "Sambucus nigra (Sambuco)", "url": "https://giardino.bio/piante/Sambucus_nigra.php" },
+          { "@type": "ListItem", "position": 60, "name": "Sambucus ebulus (Ebbio)", "url": "https://giardino.bio/piante/Sambucus_ebulus.php" },
+          { "@type": "ListItem", "position": 61, "name": "Corylus avellana (Nocciolo)", "url": "https://giardino.bio/piante/Corylus_avellana.php" },
+          { "@type": "ListItem", "position": 62, "name": "Rubus ulmifolius (Rovo)", "url": "https://giardino.bio/piante/Rubus_ulmifolius.php" },
+          { "@type": "ListItem", "position": 63, "name": "Rosa canina (Rosa selvatica)", "url": "https://giardino.bio/piante/Rosa_canina.php" },
+          { "@type": "ListItem", "position": 64, "name": "Rosa sempervirens (Rosa sempreverde)", "url": "https://giardino.bio/piante/Rosa_sempervirens.php" },
+          { "@type": "ListItem", "position": 65, "name": "Berberis vulgaris (Crespino)", "url": "https://giardino.bio/piante/Berberis_vulgaris.php" },
+          { "@type": "ListItem", "position": 66, "name": "Euonymus europaeus (Fusaggine)", "url": "https://giardino.bio/piante/Euonymus_europaeus.php" },
+          { "@type": "ListItem", "position": 67, "name": "Euonymus latifolius (Fusaggine a foglie larghe)", "url": "https://giardino.bio/piante/Euonymus_latifolius.php" },
+          { "@type": "ListItem", "position": 68, "name": "Spiraea hypericifolia (Spirea spontanea)", "url": "https://giardino.bio/piante/Spiraea_hypericifolia.php" },
+          { "@type": "ListItem", "position": 69, "name": "Genista tinctoria (Ginestra dei tintori)", "url": "https://giardino.bio/piante/Genista_tinctoria.php" },
+          { "@type": "ListItem", "position": 70, "name": "Daphne gnidium (Dafne gnidio)", "url": "https://giardino.bio/piante/Daphne_gnidium.php" },
+          { "@type": "ListItem", "position": 71, "name": "Daphne laureola (Dafne laurella)", "url": "https://giardino.bio/piante/Daphne_laureola.php" },
+          { "@type": "ListItem", "position": 72, "name": "Laurus nobilis (Alloro)", "url": "https://giardino.bio/piante/Laurus_nobilis.php" },
+          { "@type": "ListItem", "position": 73, "name": "Taxus baccata (Tasso)", "url": "https://giardino.bio/piante/Taxus_baccata.php" },
+          { "@type": "ListItem", "position": 74, "name": "Ilex aquifolium (Agrifoglio)", "url": "https://giardino.bio/piante/Ilex_aquifolium.php" },
+          { "@type": "ListItem", "position": 75, "name": "Buxus sempervirens (Bosso)", "url": "https://giardino.bio/piante/Buxus_sempervirens.php" },
+          { "@type": "ListItem", "position": 76, "name": "Hedera helix (Edera)", "url": "https://giardino.bio/piante/Hedera_helix.php" },
+          { "@type": "ListItem", "position": 77, "name": "Clematis vitalba (Vitalba)", "url": "https://giardino.bio/piante/Clematis_vitalba.php" }
+        ]
+      }
+    }
+  ]
+}

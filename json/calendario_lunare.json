@@ -1,0 +1,91 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://giardino.bio/Consigli/calendario_lunare.php",
+      "url": "https://giardino.bio/Consigli/calendario_lunare.php",
+      "name": "Calendario lunare: influenza della luna su piante e giardino | Giardino.bio",
+      "description": "Scopri il calendario lunare di Giardino.bio: guida pratica alle fasi lunari per semina, potatura e trapianti. Ottimizza la crescita delle tue piante in armonia con la luna.",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.giardino.bio/#website",
+        "name": "Giardino.bio",
+        "url": "https://www.giardino.bio/"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://giardino.bio/Consigli/calendario_lunare.php#article",
+      "isPartOf": {
+        "@id": "https://giardino.bio/Consigli/calendario_lunare.php"
+      },
+      "headline": "Calendario lunare: la forza della luna per il benessere delle tue piante",
+      "description": "Guida pratica alle fasi lunari per il giardinaggio. Scopri quando seminare, potare e raccogliere seguendo il ciclo lunare.",
+      "image": "https://giardino.bio/img/facebook/calendario_lunare.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://www.giardino.bio/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://giardino.bio/Consigli/calendario_lunare.php"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://giardino.bio/Consigli/calendario_lunare.php#widget",
+      "name": "Calcolatore Fasi Lunari e Stagionalità Agricola",
+      "url": "https://giardino.bio/Consigli/calendario_lunare.php",
+      "description": "Strumento interattivo per calcolare le fasi lunari ottimali per semina, potatura e raccolto. Adattabile per regione climatica e specifica coltura italiana.",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://giardino.bio/Consigli/calendario_lunare.php#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual è la luna migliore per potare l'olivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'olivo si pota preferibilmente in luna calante. Questo periodo favorisce la concentrazione della linfa verso l'apparato radicale, riducendo lo stress per la pianta, limitando la fuoriuscita di linfa dai tagli di potatura e prevenendo l'attacco di patogeni."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come influisce la luna calante sul limone e sugli agrumi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Per i limoni e gli agrumi, la potatura di mantenimento o di rimonda dovrebbe essere eseguita in luna calante. Questo aiuta a evitare un eccessivo rigoglio vegetativo a discapito della fruttificazione e mantiene la chioma equilibrata."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cosa fare in luna crescente e calante nel giardino?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In generale, la luna crescente è ideale per la semina e lo sviluppo delle parti aeree (foglie, fiori, frutti), poiché la linfa risale verso l'alto. La luna calante è invece propizia per la potatura, il trapianto e lo sviluppo radicale, poiché l'energia della pianta si concentra nelle radici."
+          }
+        }
+      ]
+    }
+  ]
+}

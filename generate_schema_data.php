@@ -1,0 +1,1 @@
+php generate_schema_data.php

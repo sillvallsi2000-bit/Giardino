@@ -1,0 +1,199 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Giardino.bio",
+  "url": "https://giardino.bio/index.php",
+  "description": "Consigli utili per la coltivazione delle piante in Italia: irrigazione, terriccio, luce naturale, concimazione e prevenzione per piante sane in casa e in giardino.",
+  "inLanguage": "it-IT",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Redazione Giardino.bio",
+    "url": "https://giardino.bio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+    }
+  },
+  "mainEntity": [
+    {
+      "@type": "Article",
+      "headline": "Irrigazione corretta delle piante: come evitare errori comuni",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/index.php#irrigazione",
+      "url": "https://giardino.bio/index.php#irrigazione",
+      "image": "https://giardino.bio/img/Consigli/Irrigazione.jpg",
+      "description": "Guida pratica per annaffiare le piante nel modo giusto in Italia, evitando ristagni d’acqua e radici secche.",
+      "datePublished": "2026-02-15T10:00:00+01:00",
+      "dateModified": "2026-02-15T10:00:00+01:00",
+      "articleSection": "Consigli",
+      "about": [
+        "Irrigazione delle piante",
+        "Cura delle piante",
+        "Piante in casa e in giardino"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Terriccio e drenaggio: la base per piante sane e forti",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/index.php#terriccio",
+      "url": "https://giardino.bio/index.php#terriccio",
+      "image": "https://giardino.bio/img/Consigli/Terriccio.jpg",
+      "description": "Come scegliere il terriccio migliore e migliorare il drenaggio per una crescita equilibrata delle piante.",
+      "datePublished": "2026-02-15T10:05:00+01:00",
+      "dateModified": "2026-02-15T10:05:00+01:00",
+      "articleSection": "Consigli",
+      "about": [
+        "Terriccio per piante",
+        "Drenaggio",
+        "Substrato"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Esposizione alla luce naturale: dove posizionare le piante in casa",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/index.php#luce",
+      "url": "https://giardino.bio/index.php#luce",
+      "image": "https://giardino.bio/img/Consigli/Esposizione.jpg",
+      "description": "Consigli per scegliere la posizione ideale in casa in base alla luce naturale, evitando stress e crescita debole.",
+      "datePublished": "2026-02-15T10:10:00+01:00",
+      "dateModified": "2026-02-15T10:10:00+01:00",
+      "articleSection": "Consigli",
+      "about": [
+        "Luce naturale",
+        "Piante da interno",
+        "Esposizione"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Concimazione naturale: nutrire le piante senza stressarle",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/index.php#concimazione",
+      "url": "https://giardino.bio/index.php#concimazione",
+      "image": "https://giardino.bio/img/Consigli/Concimazione.jpg",
+      "description": "Quando e come concimare in modo naturale per mantenere piante verdi, forti e resistenti durante tutto l’anno.",
+      "datePublished": "2026-02-15T10:15:00+01:00",
+      "dateModified": "2026-02-15T10:15:00+01:00",
+      "articleSection": "Consigli",
+      "about": [
+        "Concimazione naturale",
+        "Nutrienti per piante",
+        "Fertilizzanti"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Prevenire parassiti e malattie delle piante in modo naturale",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/index.php#parassiti",
+      "url": "https://giardino.bio/index.php#parassiti",
+      "image": "https://giardino.bio/img/Consigli/Prevenire.jpg",
+      "description": "Controlli e soluzioni naturali per proteggere le piante da insetti e funghi, prevenendo danni e malattie.",
+      "datePublished": "2026-02-15T10:20:00+01:00",
+      "dateModified": "2026-02-15T10:20:00+01:00",
+      "articleSection": "Consigli",
+      "about": [
+        "Parassiti delle piante",
+        "Malattie delle piante",
+        "Rimedi naturali"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Come scegliere il vaso giusto per ogni tipo di pianta",
+      "author": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Redazione Giardino.bio",
+        "url": "https://giardino.bio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://giardino.bio/img/favicon/favicon-32x32.png"
+        }
+      },
+      "mainEntityOfPage": "https://giardino.bio/index.php#vasi",
+      "url": "https://giardino.bio/index.php#vasi",
+      "image": "https://giardino.bio/img/Consigli/Come_scegliere.jpg",
+      "description": "Guida per scegliere dimensione e materiale del vaso in base alla pianta, migliorando drenaggio e crescita.",
+      "datePublished": "2026-02-15T10:25:00+01:00",
+      "dateModified": "2026-02-15T10:25:00+01:00",
+      "articleSection": "Consigli",
+      "about": [
+        "Vasi per piante",
+        "Rinvaso",
+        "Drenaggio"
+      ]
+    }
+  ]
+}
